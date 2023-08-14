@@ -28,7 +28,7 @@ Each shape program (*model.json*) is a JSON file with the following structure:
 {
   # model id
   "name": str,
-  # numerical values of all planks
+  # numerical values of all planks, the units are millimeters
   "planks": List[List],         # N x 6
   # extrusion direction of each plank
   "normal": List[List],         # N x 3
