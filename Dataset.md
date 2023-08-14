@@ -1,5 +1,3 @@
-# PlankAssembly Dataset
-
 The PlankAssembly dataset can be downloaded [here](https://manycore-research-azure.kujiale.com/manycore-research/PlankAssembly/data.zip). The dataset is released under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode). By downloading and using the dataset, you agree to the terms of this license.
 
 PlankAssembly dataset is a directory with the following structure:
